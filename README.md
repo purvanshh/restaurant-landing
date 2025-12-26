@@ -1,70 +1,85 @@
-# Getting Started with Create React App
+# Épicurien - Premium Restaurant Landing Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A luxury fine dining landing page featuring sophisticated animations, built with modern web technologies.
 
-## Available Scripts
+![Next.js](https://img.shields.io/badge/Next.js-16.1-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?logo=tailwindcss)
+![Three.js](https://img.shields.io/badge/Three.js-3D-black?logo=three.js)
 
-In the project directory, you can run:
+## ✨ Features
 
-### `npm start`
+- **Animated Background Paths** - 36 SVG paths with Framer Motion animations
+- **3D Elements** - Three.js floating golden chalice with subtle animations
+- **Scroll Reveal** - GSAP ScrollTrigger-powered section animations
+- **Premium Design** - Gold (#D4AF37) accent on deep charcoal (#0A0A0A)
+- **Typography** - Cormorant Garamond + Inter font pairing
+- **Performance Optimized** - 3D disabled on mobile, respects reduced motion
+- **SEO Ready** - Meta tags, Open Graph, Twitter cards
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🍽️ Sections
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+| Section | Description |
+|---------|-------------|
+| Hero | Animated paths, text reveal, 3D element, CTAs |
+| Experience | Philosophy, Unsplash imagery, stats |
+| Menu | 3 signature dishes with hover effects |
+| Chefs | Team profiles with grayscale-to-color transition |
+| Reservations | Booking form, contact info |
+| Footer | Branding, links, social |
 
-### `npm test`
+## 🚀 Quick Start
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+# Install dependencies
+npm install
 
-### `npm run build`
+# Run development server
+npm run dev
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Build for production
+npm run build
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tech Stack
 
-### `npm run eject`
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **UI Components**: shadcn/ui
+- **Animations**: GSAP + Framer Motion
+- **3D Graphics**: Three.js (@react-three/fiber)
+- **Icons**: Lucide React
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📁 Project Structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+src/
+├── app/
+│   ├── globals.css          # Design system
+│   ├── layout.tsx           # SEO, fonts
+│   └── page.tsx             # Page composition
+├── components/
+│   ├── ui/                  # shadcn + custom UI
+│   ├── sections/            # Page sections
+│   ├── animations/          # GSAP utilities
+│   └── 3d/                  # Three.js components
+└── lib/
+    └── utils.ts             # Utilities
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🎨 Color Palette
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+| Color | Hex | Usage |
+|-------|-----|-------|
+| Background | `#0A0A0A` | Main background |
+| Secondary | `#111111` | Cards, elevated surfaces |
+| Gold | `#D4AF37` | Accents, CTAs, highlights |
+| Text Primary | `#FFFFFF` | Headlines |
+| Text Secondary | `#CCCCCC` | Body text |
 
-## Learn More
+## 📄 License
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+MIT License
